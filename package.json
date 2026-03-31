@@ -1,0 +1,20 @@
+{
+  "name": "javascriptpractice",
+  "version": "1.0.0",
+  "description": "",
+  "main": "basics1.js",
+  "scripts": {
+    "test": "npx playwright test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^24.9.2"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^10.1.0"
+  }
+}

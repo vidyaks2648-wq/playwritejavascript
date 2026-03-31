@@ -1,0 +1,10 @@
+# Local clone of GitHub repo (same remote as origin)
+playwritejavascript/
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
